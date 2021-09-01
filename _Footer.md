@@ -1,5 +1,4 @@
-# Empresa fictícia criada para o desenvolvimento do projeto da disciplina de Engenharia de Software
-# voltada a dispor serviços gerais de construção e manutenção de casas:
+Empresa fictícia criada para o desenvolvimento do projeto da disciplina de Engenharia de Software voltada a dispor serviços gerais de construção e manutenção de casas:
 
 > Pedreiro
 > Eletricista
