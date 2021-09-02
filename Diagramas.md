@@ -4,11 +4,11 @@
 
 * **Cadastro Cliente**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CadastroCliente.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/cad_cliente.PNG)
 
 * **Cadastro Prestador**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CadastroPrestador.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/cad_prestador.PNG)
 
 * **Agendamento**
 
@@ -16,7 +16,7 @@
 
 * **Pagamento**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/Pagamento.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/Pag.PNG)
 
 * **Funcionamento do Serviço**
 
