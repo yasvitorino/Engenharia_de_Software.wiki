@@ -4,7 +4,7 @@
 
 * **Cadastro Cliente**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CLIENTE_FINAL.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CLIENTE__FINAL.PNG)
 
 * **Cadastro Prestador**
 
