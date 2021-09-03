@@ -1,6 +1,6 @@
 * **Funcionamento do Serviço**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/SERVIÇO_FINAL.PNG)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/Screenshot_20210902_223617.png)
 
 * **Cadastro Cliente**
 
