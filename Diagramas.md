@@ -8,7 +8,7 @@
 
 * **Cadastro Prestador**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/cad_prestador.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PRESTADOR_.PNG)
 
 * **Agendamento**
 
