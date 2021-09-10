@@ -16,6 +16,6 @@
 
 * Pagamento (Feito por [Yasmin Vitorino](https://www.github.com/yasvitorino))
   
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO1.PNG)
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO2.PNG)
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO3.PNG)
+   ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO1.PNG)
+   ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO2.PNG)
+   ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO3.PNG)
