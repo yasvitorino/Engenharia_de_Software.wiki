@@ -15,7 +15,7 @@
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/agendamento5.png) <br />
 
 * Pagamento (Feito por [Yasmin Vitorino](https://www.github.com/yasvitorino))
-
-(https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/PAGAMENTO1.png) <br />
-(https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/PAGAMENTO2.png) <br />
-(https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/PAGAMENTO3.png) 
+  ![]
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO1.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO2.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO3.PNG)
