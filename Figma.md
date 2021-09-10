@@ -1,10 +1,10 @@
 * Tela Inicial (Feito por [Milena Teixeira](https://www.github.com/milenatteixeira))<br />
-  ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/telainicial.PNG)
+    ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/telainicial.PNG)
 
 * Cadastro/Login/Esqueci Senha (Feito por [Mateus Queiroz](https://www.github.com/unifmfigueiredo))<br />
-  ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/login.PNG)<br />
-  ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/cadastroclienteprestador.PNG)<br />
-  ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/esquecisenha.PNG)  
+    ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/login.PNG)<br />
+    ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/cadastroclienteprestador.PNG)<br />
+    ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/esquecisenha.PNG)  
 
 * Agendamento (Feito por [Milena Teixeira](https://www.github.com/milenatteixeira))
   * Situação 1: não existe o serviço.                                                       
