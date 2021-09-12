@@ -46,8 +46,7 @@
       ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT4.PNG)
    
     * Situação 5: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo. Pagamento realizado com sucesso
-  
-    * ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT5.PNG)
+      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT5.PNG)
    
     * Situação 6: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo. Falha no pagamento
      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT6.PNG)
