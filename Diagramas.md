@@ -16,5 +16,5 @@
 
 * **Pagamento**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAGAMENTO_FINAL2.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_FINAL.PNG)
 
