@@ -17,16 +17,16 @@
 * Funcionamento do Serviço (Feito por [Milena Teixeira](https://www.github.com/milenatteixeira))
   * Situação 1: horário de solicitação de início diferente do horário de agendamento.                                                       
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento1.png) <br />
-  * Situação 2: horário correto, mas cliente não autorizou o início:
+  * Situação 2: horário correto, mas cliente não autorizou o início: <br />
     Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento2.png) <br />                               
-  * Situação 3: início autorizado, serviço em andamento:
+  * Situação 3: início autorizado, serviço em andamento: <br />
     Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento3.png) <br />
-  * Situação 4: prestador solicita o encerramento mas o cliente não autoriza:
+  * Situação 4: prestador solicita o encerramento mas o cliente não autoriza: <br />
     Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento4.png) <br />
-  * Situação 5: serviço finalizado com sucesso:
+  * Situação 5: serviço finalizado com sucesso: <br />
     Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento5.png) <br />
 
