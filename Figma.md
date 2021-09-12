@@ -42,8 +42,8 @@
     sucesso  
      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT3.PNG)
 
-    * Situação 4: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão no aplicativo.Falha no pagamento
-      
+    * Situação 4: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão no aplicativo. Falha no pagamento
+      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT4.PNG)
    
     * Situação 5: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo. Pagamento realizado com sucesso
       ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT5.PNG)
