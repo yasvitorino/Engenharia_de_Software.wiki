@@ -31,13 +31,31 @@
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento5.png) <br />
 
 * Pagamento (Feito por [Yasmin Vitorino](https://www.github.com/yasvitorino))
-    * Situação 1: Pagamento pelo App, via cartão. O cliente possui registros de cartão no aplicativo.  
+    * Situação 1: Pagamento pelo App, via cartão. O cliente possui registros de cartão no aplicativo. Pagamento realizado com 
+    sucesso  
      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT1.PNG)
-    * Situação 2: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão.  
+
+    * Situação 2: Pagamento pelo App, via cartão. O cliente possui registros de cartão no aplicativo. Falha no pagamento
+      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT2.PNG)
+
+    * Situação 3: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão no aplicativo. Pagamento realizado com 
+    sucesso  
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT3.PNG)
+
+    * Situação 4: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão no aplicativo. Falha no pagamento
+      ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT4.PNG)
    
-    * Situação 3: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo.  
+    * Situação 5: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo. Pagamento realizado com 
+    sucesso  
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT5.PNG)
    
-    * Situação 4: Pagamento pelo App, via PIX. O cliente cadastra uma nova chave.  
+    * Situação 6: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo. Falha no pagamento
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT6.PNG)
+
+    * Situação 7: Pagamento pelo App, via PIX. O cliente cadastra uma nova chave no aplicativo. Pagamento realizado com 
+    sucesso  
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_sIT7.PNG)
    
-    * Situação 5: Pagamento em dinheiro.  
-   
+    * Situação 8: Pagamento pelo App, via PIX. O cliente cadastra uma nova chave no aplicativo. Falha no pagamento
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT8.PNG)
+  
