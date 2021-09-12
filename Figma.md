@@ -14,6 +14,22 @@
   * Situação 3: há serviço e disponibilidade, solicitação agendada:
     ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/agendamento5.png) <br />
 
+* Funcionamento do Serviço (Feito por [Milena Teixeira](https://www.github.com/milenatteixeira))
+  * Situação 1: horário de solicitação de início diferente do horário de agendamento.                                                       
+    ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento1.png) <br />
+  * Situação 2: horário correto, mas cliente não autorizou o início:
+    Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
+    ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento2.png) <br />                               
+  * Situação 3: início autorizado, serviço em andamento:
+    Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
+    ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento3.png) <br />
+  * Situação 4: prestador solicita o encerramento mas o cliente não autoriza:
+    Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
+    ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento4.png) <br />
+  * Situação 5: serviço finalizado com sucesso:
+    Obs.: Primeira linha de protótipo: telas do prestador de serviço. Segunda linha: telas do cliente.
+    ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/funcionamento5.png) <br />
+
 * Pagamento (Feito por [Yasmin Vitorino](https://www.github.com/yasvitorino))
     * Situação 1: Pagamento pelo App, via cartão. O cliente possui registros de cartão no aplicativo.  
    ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT1.PNG)
