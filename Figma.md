@@ -32,7 +32,7 @@
 
 * Pagamento (Feito por [Yasmin Vitorino](https://www.github.com/yasvitorino))
     * Situação 1: Pagamento pelo App, via cartão. O cliente possui registros de cartão no aplicativo.  
-   
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PAG_SIT1.PNG)
     * Situação 2: Pagamento pelo App, via cartão. O cliente cadastra um novo cartão.  
    
     * Situação 3: Pagamento pelo App, via PIX. O cliente possui chaves salvas no aplicativo.  
