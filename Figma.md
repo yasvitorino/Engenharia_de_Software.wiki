@@ -63,10 +63,12 @@
 
 * Histórico de Serviço (Feito por [Mateus Queiroz](https://www.github.com/unifmfigueiredo))
     * Situação 1: Cliente acessa o histórico de serviço e não tem nenhum pendente ou sua avaliação é positiva. 
-     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicodeservico1.PNG)
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicoservicos.PNG)
 
     * Situação 2: Cliente acessa o histórico de serviço e tem avaliação pendente, o feedback é negativo e ele pede o ressarcimento, no entanto passou o prazo de 24h e o ressarcimento é negado.<br> 
-     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicodeservico2.PNG)
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicoservicos2.PNG)
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicoservicos3.PNG)
 
     * Situação 3: Cliente acessa o histórico de serviço e tem avaliação pendente, o feedback é negativo e ele pede o ressarcimento, está dentro do prazo de 24h e o ressarcimento é aceito.<br>
-     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicodeservico3.PNG)
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicoservicos4.PNG)
+     ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicoservicos5.PNG)
