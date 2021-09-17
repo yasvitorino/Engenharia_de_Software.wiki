@@ -20,4 +20,4 @@
 
 * **Histórico de Serviço**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historico_cliente.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/historicocliente_.PNG)
