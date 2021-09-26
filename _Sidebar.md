@@ -5,5 +5,6 @@
 * [Diagramas](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
 * [Figma](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Figma)
 * [Casos de Uso](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Casos-de-Uso)
+* * [Dicionário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Casos-de-Uso)
 * [Tarefas](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Tarefas)
 * [Equipe](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Equipe)
