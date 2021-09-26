@@ -1,3 +1,7 @@
+ * **Agendamento do Serviço**
+
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/casoagendamento.png)
+
  * **Funcionamento do Serviço**
 
 ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CasodeUsoFunc.PNG)
