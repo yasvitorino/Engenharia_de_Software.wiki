@@ -29,5 +29,6 @@
 
 ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PRESTADORPROCESSOS.PNG)
 
+* **Dicionário de Dados**
 
-
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/dicionario.png)
