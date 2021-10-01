@@ -8,7 +8,7 @@
 
  * **Funcionamento do Serviço**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UCServico.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC002.PNG)
 
  * **Pagamento**
 
@@ -16,7 +16,7 @@
 
  * **Avaliação**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UCAvaliacao.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC004.PNG)
 
  * **Processos que cada ator participa**
 
