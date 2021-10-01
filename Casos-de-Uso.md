@@ -12,7 +12,7 @@
 
  * **Funcionamento do Serviço**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC002.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC_002.PNG)
 
  * **Pagamento**
 
@@ -20,6 +20,6 @@
 
  * **Avaliação**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC004.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC_004.PNG)
 
  
