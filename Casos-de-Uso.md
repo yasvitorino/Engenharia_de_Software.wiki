@@ -1,6 +1,6 @@
  * **Agendamento do Serviço**
 
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/casoagendamento.png)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/caso%20de%20uso%20agendamento.png)
 
  * **Funcionamento do Serviço**
 
