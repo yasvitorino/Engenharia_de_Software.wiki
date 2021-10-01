@@ -2,6 +2,10 @@
 
 ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/projetodicionario.png)
 
+* **Lista de Processos que cada ator participa**
+
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTA.png)
+
  * **Agendamento do Serviço**
 
 ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/caso%20de%20uso%20agendamento.png)
@@ -12,22 +16,10 @@
 
  * **Pagamento**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CDUPAG.PNG)
 
  * **Avaliação**
 
 ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC004.PNG)
 
- * **Processos que cada ator participa**
-
- * **Cliente**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CLIENTEPROCESSOS.PNG)
-
- * **JOB EXPRESS**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/JEPROCESSOS.PNG)
-
- * **PRESTADOR DE SERVIÇOS**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PRESTADORPROCESSOS.PNG)
+ 
