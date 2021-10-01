@@ -1,3 +1,7 @@
+* **Dicionário de Dados**
+
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/projetodicionario.png)
+
  * **Agendamento do Serviço**
 
 ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/caso%20de%20uso%20agendamento.png)
@@ -27,7 +31,3 @@
  * **PRESTADOR DE SERVIÇOS**
 
 ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/PRESTADORPROCESSOS.PNG)
-
-* **Dicionário de Dados**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/dicionario.png)
