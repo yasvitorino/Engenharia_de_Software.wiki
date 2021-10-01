@@ -12,7 +12,7 @@
 
  * **Pagamento**
 
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CDUPAG.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/.PNG)
 
  * **Avaliação**
 
