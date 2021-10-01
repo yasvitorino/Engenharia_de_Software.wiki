@@ -4,7 +4,7 @@
 
 * **Lista de Processos que cada ator participa**
 
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTAPROCESSOS.png)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTASERVICOS.png)
 
  * **Agendamento do Serviço**
 
