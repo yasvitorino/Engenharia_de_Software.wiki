@@ -35,9 +35,11 @@
 
 **Fluxo de Exceção**
 <pre>
-3b. O sistema informa que o serviço buscado não existe no sistema.
-3b1. Retorna ao passo 2 do fluxo principal.
+3b. Serviço inexistente
+3b1. O sistema informa que o serviço buscado não existe no sistema.
+3b2. Retorna ao passo 2 do fluxo principal.
 
-6b. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
-6b1. Retorna ao passo 5 do fluxo principal.
+6b. Serviço indisponível
+6b1. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
+6b2. Retorna ao passo 5 do fluxo principal.
 </pre>
