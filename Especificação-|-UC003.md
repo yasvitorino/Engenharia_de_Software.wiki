@@ -1,3 +1,5 @@
+**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)**
+
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC003 |
