@@ -20,9 +20,10 @@
 5.  O cliente escolhe preencher novas informações ou usar as informações já cadastradas no sistema.
 6.  O Cliente confirma a forma de pagamento desejada.
 7.  O sistema valida as informações.
-8.  O sistema armazena o pagamento do serviço.
-9.  O sistema notifica o cliente que o pagamento foi realizado com sucesso.
-10. O sistema envia o comprovante ao cliente.
+8.  O sistema aprova as informações.
+9.  O sistema armazena o pagamento do serviço.
+10.  O sistema notifica o cliente que o pagamento foi realizado com sucesso.
+11. O sistema envia o comprovante ao cliente.
 </pre>
 
 **Fluxo Alternativo**
@@ -36,7 +37,7 @@
 
 **Fluxo de Exceção**
 <pre>
-7b.  O sistema reprova o pagamento.
-7b1. O sistema notifica ao cliente o motivo do pagamento não ter sido concluido com sucesso.
-7b2. O cliente seleciona novo modo de pagamento.
+8b.  O sistema reprova o pagamento.
+8b1. O sistema notifica ao cliente o motivo do pagamento não ter sido concluido com sucesso.
+8b2. O cliente seleciona novo modo de pagamento.
 </pre>
