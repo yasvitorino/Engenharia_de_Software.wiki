@@ -37,6 +37,6 @@
 **Fluxo de Exceção**
 <pre>
 7b.  O sistema reprova o pagamento.
-7b1. O sistema notifica o cliente o motivo do pagamento não ter sido concluido com sucesso.
+7b1. O sistema notifica ao cliente o motivo do pagamento não ter sido concluido com sucesso.
 7b2. O cliente seleciona novo modo de pagamento.
 </pre>
