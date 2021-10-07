@@ -1,18 +1,36 @@
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador |  |
-| Atores |  |
-| Sumário |  |
-| Complexidade |  |
-| Pré-Condições |  |
-| Pós-Condições |  |
-| Ponto de Inclusão |  |
-| Ponto de Extensão |  |
+| Identificador | UC003 |
+| Atores | Cliente |
+| Sumário | Realizar o pagamento do serviço |
+| Complexidade | Média |
+| Pré-Condições | O cliente deve ter realizado o agendamento|
+| Pós-Condições | O sistema deve armazenar as informações de pagamento e notificar o cliente  |
+| Ponto de Inclusão | Não há |
+| Ponto de Extensão | Não há |
 
 --------------------------
 
 **Fluxo Principal**
+1.  O cliente é direcionado a tela de pagamento.
+2.  O cliente seleciona a opção de pagamento pelo App.
+3.  O sistema exibe as opções de pagamento por cartão ou pix.
+4.  O cliente seleciona uma das duas opções.
+5.  O cliente escolhe preencher novas informações ou usar as informações já cadastradas no sistema.
+6.  O Cliente confirma a forma de pagamento desejada.
+7.  O sistema valida as informações.
+8.  O sistema armazena o pagamento do serviço.
+9.  O sistema notifica o cliente que o pagamento foi realizado com sucesso.
+10. O sistema envia o comprovante ao cliente.
 
 **Fluxo Alternativo**
+2b.  O cliente escolher pagar em dinheiro (Após a realização do serviço).
+2b1. O cliente diz quanto irá pagar para que seja calculado o troco.
+2b2. O sistema notifica o cliente que o pagamento foi selecionado com sucesso. 
+2b3. O sistema envia o comprovante para o cliente ao final do serviço.
+
 
 **Fluxo de Exceção**
+7b.  O sistema reprova o pagamento.
+7b1. O sistema notifica o cliente o motivo do pagamento não ter sido concluido com sucesso.
+7b2. O cliente seleciona novo modo de pagamento.
