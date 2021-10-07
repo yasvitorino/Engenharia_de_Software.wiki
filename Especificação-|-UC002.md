@@ -2,11 +2,11 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC002 |
+| Identificador | UC002 | 
 | Atores | Principal: Prestador |
 | Sumário | Realizar serviço solicitado |
 | Complexidade | Média |
-| Pré-Condições | O cliente deve ter solicitado serviço |
+| Pré-Condições | O cliente deve ter realizado o agendamento para poder solicitar o serviço|
 | Pós-Condições | O prestador deve ter realizado serviço |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
@@ -36,5 +36,5 @@
 </pre>
 **Fluxo de Exceção**
 <pre>
-1b. Prestador não aparece para realizar serviço.
+1b. Prestador não compareceu para realizar o serviço.
 </pre>
