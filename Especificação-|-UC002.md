@@ -4,12 +4,12 @@
 | ------ | ------ |
 | Identificador | UC002 | 
 | Atores | Principal: Prestador |
-| Sumário | Realizar serviço solicitado |
+| Sumário | Prestador realizar serviço solicitado pelo cliente. |
 | Complexidade | Média |
-| Pré-Condições | O cliente deve ter realizado o agendamento para poder solicitar o serviço|
-| Pós-Condições | O prestador deve ter realizado serviço |
-| Ponto de Inclusão | Não há |
-| Ponto de Extensão | Não há |
+| Pré-Condições | O cliente deve ter realizado o agendamento para poder solicitar o serviço.|
+| Pós-Condições | O prestador deve ter realizado o serviço e esperando o pagamento do cliente.|
+| Ponto de Inclusão | Não há.|
+| Ponto de Extensão | Não há.|
 
 --------------------------
 
