@@ -12,7 +12,7 @@
 --------------------------
 
 **Fluxo Principal**
-1.  O cliente é direcionado a tela de pagamento.
+1.  O cliente é direcionado à tela de pagamento.
 2.  O cliente seleciona a opção de pagamento pelo App.
 3.  O sistema exibe as opções de pagamento por cartão ou pix.
 4.  O cliente seleciona uma das duas opções.
