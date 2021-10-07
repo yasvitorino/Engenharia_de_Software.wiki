@@ -1,3 +1,5 @@
+**Feito por [Mateus Queiroz](https://github.com/unifmfigueiredo)**
+
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC002 |
