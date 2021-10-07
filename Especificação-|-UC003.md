@@ -5,7 +5,7 @@
 | Sumário | Realizar o pagamento do serviço |
 | Complexidade | Média |
 | Pré-Condições | O cliente deve ter realizado o agendamento|
-| Pós-Condições | O sistema deve armazenar as informações de pagamento e notificar o cliente  |
+| Pós-Condições | O sistema deve armazenar as informações de pagamento e enviar o comprovante ao cliente  |
 | Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
