@@ -1,7 +1,7 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC003 |
-| Atores | Cliente |
+| Atores | Principal: Cliente |
 | Sumário | Realizar o pagamento do serviço |
 | Complexidade | Média |
 | Pré-Condições | O cliente deve ter realizado o agendamento|
