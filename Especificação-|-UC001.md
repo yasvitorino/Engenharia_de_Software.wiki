@@ -30,13 +30,13 @@
 **Fluxo Alternativo**
 <pre>
 7b. O cliente não confirma o agendamento.
-7b1. O sistema fecha a solicitação e exibe o campo de pesquisa de serviços existentes.
+7b1. Retorna ao passo 2 do fluxo principal.
 </pre>
 
 **Fluxo de Exceção**
 <pre>
 3b. O sistema informa que o serviço buscado não existe no sistema.
-3b1. O sistema fecha a solicitação e exibe o campo de pesquisa de serviços existentes.
+3b1. Retorna ao passo 2 do fluxo principal.
 
 6b. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
 6b1. Retorna ao passo 5 do fluxo principal.
