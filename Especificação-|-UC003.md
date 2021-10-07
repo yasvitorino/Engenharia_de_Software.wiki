@@ -12,6 +12,7 @@
 --------------------------
 
 **Fluxo Principal**
+<pre>
 1.  O cliente é direcionado à tela de pagamento.
 2.  O cliente seleciona a opção de pagamento pelo App.
 3.  O sistema exibe as opções de pagamento por cartão ou pix.
@@ -22,15 +23,20 @@
 8.  O sistema armazena o pagamento do serviço.
 9.  O sistema notifica o cliente que o pagamento foi realizado com sucesso.
 10. O sistema envia o comprovante ao cliente.
+</pre>
 
 **Fluxo Alternativo**
+<pre>
 2b.  O cliente escolher pagar em dinheiro (Após a realização do serviço).
 2b1. O cliente diz quanto irá pagar para que seja calculado o troco.
 2b2. O sistema notifica o cliente que o pagamento foi selecionado com sucesso. 
 2b3. O sistema envia o comprovante para o cliente ao final do serviço.
+</pre>
 
 
 **Fluxo de Exceção**
+<pre>
 7b.  O sistema reprova o pagamento.
 7b1. O sistema notifica o cliente o motivo do pagamento não ter sido concluido com sucesso.
 7b2. O cliente seleciona novo modo de pagamento.
+</pre>
