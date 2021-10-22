@@ -5,6 +5,8 @@
 * [Equipe](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Equipe)
 * [Lista de Tarefas do Negócio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Tarefas)
 * [Diagramas de Atividades](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
+* [Diagramas de Domínio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Dom%C3%ADnio
+)
 
 **Diagramas**
 
