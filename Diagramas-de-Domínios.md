@@ -31,7 +31,7 @@ Pagamento deve conter os seguintes parâmetros:
 
 ### Diagrama de Domínio - Serviço:
 
-Pagamento deve conter os seguintes parâmetros:
+Serviço deve conter os seguintes parâmetros:
 * Nome do serviço escolhido
 * Descrição do serviço, detalhamento do que foi solicitado pelo cliente (ex: Montar estante, instalar chuveiro) <br /> 
 
