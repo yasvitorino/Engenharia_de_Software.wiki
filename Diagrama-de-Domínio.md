@@ -1,0 +1,48 @@
+**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
+
+### Diagrama de Domínio - Pagamento:
+<br />
+Pagamento deve conter os seguintes parâmetros:
+
+* Data do pagamento, indicando a data que o pagamento foi realizado
+* Campo indicando se o cliente precisa de troco
+* Valor do Troco
+* Forma de pagamento escolhido pelo cliente (pelo app ou em dinheiro)
+* Tipo de pagamento escolhido pelo cliente, Pix ou Cartão de crédito, para pagamento pelo app, ou NULL, para pagamento em dinheiro. <br />
+
+
+    ### Pagamento = data_pagamento + precisa_troco + troco + forma_pagamento + tipo_pagamento  
+<br />
+
+
+|  | Pagamento |
+| ------ | ------ |
+| data_pagamento | Tipo: Data (MM/YYYY) |
+| precisa_troco | Tipo: binário  |
+| troco | Tipo: Númerico  |
+| forma_pagamento| Tipo: 'Pagamento pelo App' , 'Dinheiro'  |
+| tipo_pagamento| Tipo: Null (para pagamento em dinheiro), 'PIX' (para pagamento pelo App), 'Cartão de Crédito' (para pagamento pelo App) | <br /> <br />
+
+
+<br /> 
+
+
+**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
+
+### Diagrama de Domínio - Serviço:
+
+Pagamento deve conter os seguintes parâmetros:
+* Nome do serviço escolhido
+* Descrição do serviço, detalhamento do que foi solicitado pelo cliente (ex: Montar estante, instalar chuveiro) <br /> 
+
+    ### Serviço: nome_servico + descricao_servico <br /> 
+
+
+
+
+|  | Serviço |
+| ------ | ------ |
+| nome_servico | Tipo: ‘Pedreiro’ , ‘Eletricista’ , ‘Pintor’ , ‘Encanador’ , ‘Chaveiro’ , ‘Jardineiro’ , ‘Mecânico’ , ‘Montador’|
+| descricao_servico |Tipo: Alfabético|
+
+
