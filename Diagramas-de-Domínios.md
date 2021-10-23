@@ -5,19 +5,21 @@
 Pagamento deve conter os seguintes parâmetros:
 
 * Data do pagamento, indicando a data que o pagamento foi realizado
+* Valor cobrado no serviço
 * Campo indicando se o cliente precisa de troco
 * Valor do Troco
 * Forma de pagamento escolhido pelo cliente (pelo app ou em dinheiro)
 * Tipo de pagamento escolhido pelo cliente, Pix ou Cartão de crédito, para pagamento pelo app, ou NULL, para pagamento em dinheiro. <br />
 
 
-    ### Pagamento = data_pagamento + precisa_troco + troco + forma_pagamento + tipo_pagamento  
+    ### Pagamento = data_pagamento + val_cob + val precisa_troco + troco + forma_pagamento + tipo_pagamento  
 <br />
 
 
 |  | Pagamento |
 | ------ | ------ |
 | data_pagamento | Tipo: Data (MM/YYYY) |
+| val_cob| Tipo: Númerico  |
 | precisa_troco | Tipo: binário  |
 | troco | Tipo: Númerico  |
 | forma_pagamento| Tipo: 'Pagamento pelo App' , 'Dinheiro'  |
