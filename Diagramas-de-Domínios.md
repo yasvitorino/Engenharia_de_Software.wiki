@@ -1,6 +1,11 @@
-**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
+### Diagrama de Domínio 
 
-### Diagrama de Domínio - Pagamento:
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/Diagrama_dominio.jpg)
+
+
+
+### Dicionário de Dados - Pagamento:
+**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
 <br />
 Pagamento deve conter os seguintes parâmetros:
 
@@ -29,9 +34,9 @@ Pagamento deve conter os seguintes parâmetros:
 <br /> 
 
 
-**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
 
-### Diagrama de Domínio - Serviço:
+### Dicionário de Dados - Serviço:
+**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
 
 Serviço deve conter os seguintes parâmetros:
 * Nome do serviço escolhido
