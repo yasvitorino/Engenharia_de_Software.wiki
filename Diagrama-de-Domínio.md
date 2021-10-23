@@ -1,6 +1,6 @@
 ### Diagrama de Domínio 
 
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/Diagrama_dominio.jpg)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagramadominio.png)
 
 
 
