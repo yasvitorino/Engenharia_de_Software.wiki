@@ -92,3 +92,44 @@ Agendamento deve conter os seguintes parâmetros:
 | status | Tipo: Variável 'Pendente', 'Realizado', 'Pago', 'Pendente de Pagamento', 'Avaliado', 'Pendente de Aprovação' |
 
 --------------------------
+
+## Dicionário de Dados - Pessoa:
+**Feito por [Mateus Queiroz](https://github.com/unifmfigueiredo)** <br /> 
+<br />
+Pessoa deve conter os seguintes parâmetros:
+
+* Nome
+* CPF
+* Telefone
+* Endereço
+* E-mail
+* Sexo
+* Data de Nascimento
+
+### Pessoa = nome + cpf + telefone + endereco + e-mail + sexo + data_nascimento <br/>
+
+|  | Pessoa |
+| ------ | ------ |
+| nome | Tipo: Alfabético |
+| cpf | Tipo: Númerico  |
+| telefone | Tipo: Numérico |
+| endereco | Tipo: Alfanumérico  |
+| e-mail | Tipo: Alfanumérico   |
+| sexo | Tipo: ‘M, F’ |
+| data_nascimento| Tipo: Data: DD/MM/YYYY | <br /> <br />
+
+--------------------------
+## Dicionário de Dados - Avaliação:
+Avaliação deve conter os seguintes parâmetros:
+
+* Data, indicando a data em que o serviço foi realizado.
+* Descrição, local onde o cliente avalia o serviço do prestador.
+* Qtd de Estrelas, método de avaliar o prestador.
+
+### Avaliação = data + descricao + qtd_estrelas <br/>
+
+|  | Avaliação |
+| ------ | ------ |
+| data | Tipo: Data: DD/MM/YYYY |
+| descricao | Tipo: Alfabético |
+| qtd_estrelas | Tipo: ‘★, ★ ★, ★ ★ ★, ★ ★ ★ ★, ★ ★ ★ ★ ★’ | <br /> <br />
