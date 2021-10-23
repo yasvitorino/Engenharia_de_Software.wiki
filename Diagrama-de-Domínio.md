@@ -52,4 +52,43 @@ Serviço deve conter os seguintes parâmetros:
 | nome_servico | Tipo: ‘Pedreiro’ , ‘Eletricista’ , ‘Pintor’ , ‘Encanador’ , ‘Chaveiro’ , ‘Jardineiro’ , ‘Mecânico’ , ‘Montador’|
 | descricao_servico |Tipo: Alfabético|
 
+--------------------------
 
+## Diagrama de Domínio - Ressarcimento
+
+### Feito por [Milena Teixeira](https://github.com/milenatteixeira) <br /> 
+
+Ressarcimento deve conter os seguintes parâmetros:
+
+* Data do solicitação, indicando a data que o ressarcimento foi solicitado
+* Valor cobrado no serviço
+* Data do aceite da solicitação, indicando a data que o ressarcimento foi confirmado. NULL caso não seja aprovado.
+* Justificativa, indicando a justificativa do cliente para solicitar o ressarcimento
+
+### Ressarcimento = data_solicitação + val_cob + data_aceite + justificativa  
+
+|  | Ressarcimento |
+| ------ | ------ |
+| data_solicitação | Tipo: Data (DD/MM/YYYY) |
+| val_cob| Tipo: Númerico  |
+| data_aceite | Tipo: Data (DD/MM/YYYY) |
+| justificativa | Tipo: Alfanumérico |
+
+## Diagrama de Domínio - Agendamento
+Agendamento deve conter os seguintes parâmetros:
+
+* Endereço, indicando a endereço do cliente
+* Data, indicando a data que o serviço será realizado
+* Hora, indicando o horário que o serviço deverá começar
+* Status, indicando os status que o agendamento poderá ter
+
+### Agendamento = endereço + data_serviço + hora_serviço + status_agendamento
+
+|  | Agendamento |
+| ------ | ------ |
+| endereço | Tipo: Alfanumérico |
+| data_serviço | Tipo: Data (DD/MM/YYYY) |
+| hora | Tipo: Hora (HH:MM) |
+| status | Tipo: Variável 'Pendente', 'Realizado', 'Pago', 'Pendente de Pagamento', 'Avaliado', 'Pendente de Aprovação' |
+
+--------------------------
