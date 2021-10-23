@@ -56,7 +56,7 @@ Serviço deve conter os seguintes parâmetros:
 
 ## Diagrama de Domínio - Ressarcimento
 
-### Feito por [Milena Teixeira](https://github.com/milenatteixeira) <br /> 
+Feito por [Milena Teixeira](https://github.com/milenatteixeira) <br />
 
 Ressarcimento deve conter os seguintes parâmetros:
 
