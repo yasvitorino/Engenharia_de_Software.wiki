@@ -16,15 +16,16 @@
 
 **Fluxo Principal**
 <pre>
-1. O cliente acessa o aplicativo.
-2. O sistema exibe o campo de pesquisa de serviços existentes.
-3. O cliente busca pelo serviço desejado.
-4. O sistema exibe o formulário de agendamento.
-5. O cliente preenche o formulário com as informações necessárias.
-6. O sistema informa que há disponibilidade de agendamento e solicita a confirmação.
-7. O cliente confirma o agendamento.
-8. O sistema armazena as informações do agendamento.
-9. O sistema notifica o cliente e o prestador de serviço.
+1. O cliente acessa o aplicativo e realiza o login.
+2. O sistema valida o login.
+3. O sistema exibe o campo de pesquisa de serviços existentes.
+4. O cliente busca pelo serviço desejado.
+5. O sistema exibe o formulário de agendamento.
+6. O cliente preenche o formulário com as informações necessárias.
+7. O sistema informa que há disponibilidade de agendamento e solicita a confirmação.
+8. O cliente confirma o agendamento.
+9. O sistema armazena as informações do agendamento.
+10. O sistema notifica o cliente e o prestador de serviço.
 </pre>
 
 **Fluxo Alternativo**
@@ -35,11 +36,15 @@
 
 **Fluxo de Exceção**
 <pre>
-3b. Serviço inexistente
-3b1. O sistema informa que o serviço buscado não existe no sistema.
-3b2. Retorna ao passo 2 do fluxo principal.
+2b. Login inválido
+2b1. O sistema informa que as informações de login estão incorretas.
+2b2. Retorna ao passo 1 do fluxo principal.
 
-6b. Serviço indisponível
-6b1. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
-6b2. Retorna ao passo 5 do fluxo principal.
+5b. Serviço inexistente
+5b1. O sistema informa que o serviço buscado não existe no sistema.
+5b2. Retorna ao passo 4 do fluxo principal.
+
+7b. Serviço indisponível
+7b1. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
+7b2. Retorna ao passo 6 do fluxo principal.
 </pre>
