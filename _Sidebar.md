@@ -24,4 +24,4 @@
 
 **Modelos de Projeto**
 
-* [Especificação | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
+* [Sequência de Casos de Uso | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Agendamento)
