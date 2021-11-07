@@ -22,3 +22,6 @@
 * [Especificação | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003)
 * [Especificação | UC004 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004)
 
+**Modelos de Projeto**
+
+* [Especificação | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
