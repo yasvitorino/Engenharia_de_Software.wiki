@@ -6,6 +6,7 @@
 * [Lista de Tarefas do Negócio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Tarefas)
 * [Diagramas de Atividades](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
 * [Diagrama de Domínio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Dom%C3%ADnio)
+* [Modelo de Projeto - Casos de Uso](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Modelo-de-Projeto---Casos-de-Uso)
 
 **Diagramas**
 
