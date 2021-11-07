@@ -24,4 +24,4 @@
 
 **Modelos de Projeto**
 
-* [Sequência de Casos de Uso | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Agendamento)
+* [Sequência de Casos de Uso | Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Agendamento)
