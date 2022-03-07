@@ -6,20 +6,7 @@
 
 ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTASERVICOS.PNG)
 
- * **Agendamento do Serviço**
+ * **Diagrama de Casos de Uso**
 
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/caso%20de%20uso%20agendamento.png)
-
- * **Funcionamento do Serviço**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC_002.PNG)
-
- * **Pagamento**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/CDUPAG.PNG)
-
- * **Avaliação**
-
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/UC_004.PNG)
-
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/DIAGRAMA%20DE%20CLASSE.dr2awio.png)
  
