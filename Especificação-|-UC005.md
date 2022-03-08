@@ -16,6 +16,7 @@
 
 **Fluxo Principal**
 <pre>
+1. Gateaway 
 
 </pre>
 
@@ -26,5 +27,6 @@
 
 **Fluxo de Exceção**
 <pre>
-
+dados indevidos
+nao receber
 </pre>
