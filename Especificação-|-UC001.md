@@ -8,7 +8,7 @@
 | Complexidade | Baixa |
 | Pré-Condições | O sistema deve exibir o campo de pesquisa de serviços e o formulário de agendamento |
 | Pós-Condições | O sistema deve armazenar as informações do agendamento, notificar o cliente e o prestador de serviço |
-| Ponto de Inclusão | Não há |
+| Ponto de Inclusão | UC006 - Autenticar Usuário. |
 | Ponto de Extensão | Não há |
 
 --------------------------
