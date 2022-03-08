@@ -1,4 +1,4 @@
-**Feito por [Marcella Costa]()**
+**Feito por [Marcella Costa](https://github.com/MarceCM)**
 
 |  | Caso de Uso |
 | ------ | ------ |
@@ -8,7 +8,7 @@
 | Complexidade | Média |
 | Pré-Condições | O cliente deve realizar um pagamento |
 | Pós-Condições | O gateaway de pagamento deve armazenar esse valor e repassar para o prestador de serviço |
-| Ponto de Inclusão | UC003 - Realiza pagamento |
+| Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
 --------------------------
