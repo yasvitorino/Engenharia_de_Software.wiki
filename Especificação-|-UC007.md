@@ -16,7 +16,9 @@
 
 **Fluxo Principal**
 <pre>
-
+1. O sistema gera um token para o cliente
+2. O cliente passa o token para o prestador de serviço
+3. O prestador de serviço coloca o token no sistema dele
 </pre>
 
 **Fluxo Alternativo**
