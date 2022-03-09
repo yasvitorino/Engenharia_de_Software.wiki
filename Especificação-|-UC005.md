@@ -19,7 +19,6 @@
 1. Sistema solicita um pagamento para o gateway
 2. O gateway recebe os dados do cliente e processa o pagamento
 3. O gateway aprova o pagamento, envia o comprovante do cliente e repassa o valor pro prestador de serviço.
-
 </pre>
 
 **Fluxo Alternativo**
