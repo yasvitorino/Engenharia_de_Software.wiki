@@ -16,7 +16,9 @@
 
 **Fluxo Principal**
 <pre>
-1. Gateaway 
+1. Sistema solicita um pagamento para o gateway
+2. O gateway recebe os dados do cliente e processa o pagamento
+3. O gateway aprova o pagamento, envia o comprovante do cliente e repassa o valor pro prestador de serviço.
 
 </pre>
 
@@ -27,6 +29,6 @@
 
 **Fluxo de Exceção**
 <pre>
-dados indevidos
-nao receber
+3b. O gateway não aprova o pagamento devido a dados incorretos ou cartão sem saldo. 
+3c. O gateway mostra uma mensagem do erro e pede para o cliente inserir novamente os dados.
 </pre>
