@@ -6,7 +6,7 @@
 * [Lista de Tarefas do Negócio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Tarefas)
 * [Diagramas de Atividades](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
 * [Diagrama de Domínio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Dom%C3%ADnio)
-* [Diagrama de Classe](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Classe)
+* [Diagrama de Classes](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Classes)
 
 
 **Diagramas**
