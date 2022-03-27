@@ -29,6 +29,7 @@
 
 **Diagramas de Sequência**
 * [Diagrama de Sequência | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia----UC003)
+* [Diagrama de Sequência | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia----UC002)
 
 
 **Modelos de Projeto**
