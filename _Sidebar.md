@@ -31,7 +31,7 @@
 * [Diagrama de Sequência | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001-Agendamento-do-Servi%C3%A7o)
 * [Diagrama de Sequência | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002-Funcionamento-do-Servi%C3%A7o)
 * [Diagrama de Sequência | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003-Pagamento)
-* [Diagrama de Sequência | UC004 Avaliação]
+* [Diagrama de Sequência | UC004 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004-Avalia%C3%A7%C3%A3o)
 
 
 
