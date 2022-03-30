@@ -22,12 +22,12 @@
 </pre>
 
 **Fluxo Alternativo**
-<pre>
 
+<pre>
+3b. O gateway não aprova o pagamento devido a dados incorretos ou cartão sem saldo. 
+4b. O gateway mostra uma mensagem do erro e pede para o cliente inserir novamente os dados.
 </pre>
 
 **Fluxo de Exceção**
 <pre>
-3b. O gateway não aprova o pagamento devido a dados incorretos ou cartão sem saldo. 
-4b. O gateway mostra uma mensagem do erro e pede para o cliente inserir novamente os dados.
 </pre>
