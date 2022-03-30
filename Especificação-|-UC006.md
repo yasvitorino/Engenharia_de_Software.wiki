@@ -23,12 +23,12 @@
 
 **Fluxo Alternativo**
 <pre>
-
+1b. O cliente digita os dados do login errado. 
+2b. O sistema exibe uma mensagem de erro.
+3b. O sistema solicita que o cliente insira novamente os dados de login.
 </pre>
 
 **Fluxo de Exceção**
 <pre>
-1b. O cliente digita os dados do login errado. 
-2b. O sistema exibe uma mensagem de erro.
-3b. O sistema solicita que o cliente insira novamente os dados de login.
+
 </pre>
