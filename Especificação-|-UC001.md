@@ -29,12 +29,6 @@
 
 **Fluxo Alternativo**
 <pre>
-7b. O cliente não confirma o agendamento.
-7b1. Retorna ao passo 2 do fluxo principal.
-</pre>
-
-**Fluxo de Exceção**
-<pre>
 2b. Login inválido
 2b1. O sistema informa que as informações de login estão incorretas.
 2b2. Retorna ao passo 1 do fluxo principal.
@@ -46,4 +40,10 @@
 6b. Serviço indisponível
 6b1. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
 6b2. Retorna ao passo 5 do fluxo principal.
+</pre>
+
+**Fluxo de Exceção**
+<pre>
+7b. O cliente não confirma o agendamento.
+7b1. Retorna ao passo 2 do fluxo principal.
 </pre>
