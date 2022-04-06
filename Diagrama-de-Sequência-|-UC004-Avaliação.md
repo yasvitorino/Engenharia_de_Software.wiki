@@ -1,1 +1,1 @@
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/DSAvaliacao.PNG)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/diagrama%20de%20sequencias-Avalia%C3%A7%C3%A3o.drawio%20(1).png?raw=true)
