@@ -12,4 +12,4 @@ Passo a passo:
 8. Cliente notifica que o serviço foi concluído.
 9. Sistema encerra serviço. 
 </pre>
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/Diagrama%20sequencia%20-%20Serviço.drawio.png)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama%20de%20sequencias-Funcionamento%20do%20Servi%C3%A7o.drawio%20(2).png)
