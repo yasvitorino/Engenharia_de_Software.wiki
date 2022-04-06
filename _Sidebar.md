@@ -32,8 +32,9 @@
 * [Diagrama de Sequência | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002-Funcionamento-do-Servi%C3%A7o)
 * [Diagrama de Sequência | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003-Pagamento)
 * [Diagrama de Sequência | UC004 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004-Avalia%C3%A7%C3%A3o)
-
-
+* [Diagrama de Sequência | UC005 Gerenciador de Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC005---Gerenciador-de-Pagamento)
+* [Diagrama de Sequência | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006-Autenticador-de-Usu%C3%A1rio)
+* [Diagrama de Sequência | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007-Autoriza-Prestador)
 
 **Modelos de Projeto**
 
