@@ -1,8 +1,3 @@
-### Diagrama de Domínio 
-
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagramadeedominio.png)
-
-
 
 ### Dicionário de Dados - Pagamento:
 **Feito por [Yasmin Vitorino](https://github.com/yasvitorino)** <br /> 
