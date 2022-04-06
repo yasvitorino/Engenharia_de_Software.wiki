@@ -4,12 +4,11 @@
 * [Descrição](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Descri%C3%A7%C3%A3o-do-Projeto)
 * [Equipe](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Equipe)
 * [Lista de Tarefas do Negócio](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Tarefas)
-* [Diagrama de Classes](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Classes)
-
 
 **Diagramas**
 
 * [Casos de Uso](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Casos-de-Uso)
+* [Classes](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Classes)
 
 **Protótipos**
 
@@ -26,6 +25,7 @@
 * [Especificação | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
 
 **Diagramas de Sequência**
+
 * [Diagrama de Sequência | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001-Agendamento-do-Servi%C3%A7o)
 * [Diagrama de Sequência | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002-Funcionamento-do-Servi%C3%A7o)
 * [Diagrama de Sequência | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003-Pagamento)
@@ -34,7 +34,10 @@
 * [Diagrama de Sequência | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006-Autenticador-de-Usu%C3%A1rio)
 * [Diagrama de Sequência | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007-Autoriza-Prestador)
 
+**Diagrama de Estados**
+
 **Diagramas de Atividades**
+
 * [Diagramas de Atividades](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
 
 
