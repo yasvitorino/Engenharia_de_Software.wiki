@@ -37,11 +37,6 @@
 **Diagramas de Atividades**
 * [Diagramas de Atividades](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
 
-**Modelos de Projeto**
 
-* [Sequência de Casos de Uso | Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Agendamento)
-* [Sequência de Casos de Uso | Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Funcionamento)
-* [Sequência de Casos de Uso | Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Avaliação)
-* [Sequência de Casos de Uso | Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Sequ%C3%AAncia-de-Casos-de-Uso-%7C-Pagamento)
 
 
