@@ -1,1 +1,1 @@
-![]{https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama_sequencia/diagrama%20de%20sequencias-Autentica%20usuario.drawio.png}
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama_sequencia/diagrama%20de%20sequencias-Autentica%20usuario.drawio.png)
