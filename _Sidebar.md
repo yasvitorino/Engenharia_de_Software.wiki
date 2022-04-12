@@ -43,7 +43,7 @@
 * [Diagrama de Estados | Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Avalia%C3%A7%C3%A3o)
 * [Diagrama de Estados | Ressarcimento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Ressarcimento)
 * [Diagrama de Estados | Cliente](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Cliente)
-* [Diagrama de Estados | Prestador]()
+* [Diagrama de Estados | Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Prestador)
 * [Diagrama de Estados | Pagamento]()
 * [Diagrama de Estados | Serviço]()
 * [Diagrama de Estados | Agendamento]()
