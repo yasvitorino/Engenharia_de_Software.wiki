@@ -6,7 +6,7 @@
 | Atores | Principal: Cliente|
 | Sumário | Realizar agendamento de um serviço |
 | Complexidade | Baixa |
-| Pré-Condições | O sistema deve exibir o campo de pesquisa de serviços e o formulário de agendamento |
+| Pré-Condições | O sistema deve exibir o campo de pesquisa de serviços e o formulário de agendamento e o usuário deve estar logado|
 | Pós-Condições | O sistema deve armazenar as informações do agendamento, notificar o cliente e o prestador de serviço |
 | Ponto de Inclusão | UC006 - Autenticar Usuário. |
 | Ponto de Extensão | Não há |
