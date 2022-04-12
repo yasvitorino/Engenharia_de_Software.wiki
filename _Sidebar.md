@@ -46,7 +46,7 @@
 * [Diagrama de Estados | Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Prestador)
 * [Diagrama de Estados | Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Pagamento)
 * [Diagrama de Estados | Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Servi%C3%A7o)
-* [Diagrama de Estados | Agendamento]()
+* [Diagrama de Estados | Agendamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Agendamento)
 
 **Diagramas de Atividades**
 
