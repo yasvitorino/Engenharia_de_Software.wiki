@@ -39,7 +39,7 @@
 * [Diagrama de Sequência | UC009 Cadastro Pessoa]()
 
 **Diagrama de Estados**
-* [Diagrama de Estados | Pessoa]()
+* [Diagrama de Estados | Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Pessoa)
 * [Diagrama de Estados | Avaliação]()
 * [Diagrama de Estados | Ressarcimento]()
 * [Diagrama de Estados | Cliente]()
