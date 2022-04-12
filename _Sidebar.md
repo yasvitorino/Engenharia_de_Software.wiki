@@ -23,6 +23,8 @@
 * [Especificação | UC005 Gerenciador de Pagamentos](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005)
 * [Especificação | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006)
 * [Especificação | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
+* [Especificação | UC008 Ressarcimento]()
+* [Especificação | UC009 Cadastro Pessoa]()
 
 **Diagramas de Sequência**
 
@@ -33,8 +35,18 @@
 * [Diagrama de Sequência | UC005 Gerenciador de Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC005---Gerenciador-de-Pagamento)
 * [Diagrama de Sequência | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006-Autenticador-de-Usu%C3%A1rio)
 * [Diagrama de Sequência | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007-Autoriza-Prestador)
+* [Diagrama de Sequência | UC008 Ressarcimento]()
+* [Diagrama de Sequência | UC009 Cadastro Pessoa]()
 
 **Diagrama de Estados**
+* [Diagrama de Estados | Pessoa]()
+* [Diagrama de Estados | Avaliação]()
+* [Diagrama de Estados | Ressarcimento]()
+* [Diagrama de Estados | Cliente]()
+* [Diagrama de Estados | Prestador]()
+* [Diagrama de Estados | Pagamento]()
+* [Diagrama de Estados | Serviço]()
+* [Diagrama de Estados | Agendamento]()
 
 **Diagramas de Atividades**
 
