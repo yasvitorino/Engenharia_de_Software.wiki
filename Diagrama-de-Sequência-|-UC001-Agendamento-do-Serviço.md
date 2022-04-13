@@ -1,1 +1,1 @@
-![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/AgendamentoServico.png)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/diagrama_sequencia/DSAgendamento.png)
