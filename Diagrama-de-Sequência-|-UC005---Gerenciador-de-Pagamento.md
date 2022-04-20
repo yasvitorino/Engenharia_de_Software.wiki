@@ -1,1 +1,1 @@
-![]()
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/diagrama_sequencia/diagrama%20de%20sequencias-Gerenciador%20de%20Pagamento.drawio.png)
