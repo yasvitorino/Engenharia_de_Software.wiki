@@ -21,7 +21,6 @@
 3. Usuário preenche o formulário.
 4. Sistema armazena essas informações.
 5. Sistema retorna para o usuário que o cadastro dele foi realizado. 
-
 </pre>
 
 **Fluxo Alternativo**
