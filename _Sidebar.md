@@ -24,7 +24,7 @@
 * [Especificação | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006)
 * [Especificação | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
 * [Especificação | UC008 Ressarcimento]()
-* [Especificação | UC009 Cadastro Pessoa]()
+* [Especificação | UC009 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009-Cadastro-Pessoa)
 
 **Diagramas de Sequência**
 
