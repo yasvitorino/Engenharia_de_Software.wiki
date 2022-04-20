@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC008 |
+| Identificador | UC009 |
 | Atores | Principal: Cliente|
 | Sumário | Realizar Cadastro na Plataforma |
 | Complexidade | Baixa |
