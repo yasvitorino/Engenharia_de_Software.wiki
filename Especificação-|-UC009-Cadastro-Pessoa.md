@@ -6,8 +6,8 @@
 | Atores | Principal: Cliente e Prestador de Serviço|
 | Sumário | Realizar Cadastro na Plataforma |
 | Complexidade | Baixa |
-| Pré-Condições | O sistema deve exibir o formulário para preenchimento do usuário|
-| Pós-Condições | O sistema deve armazenar as informações desse formulário criando um login para esse usuário |
+| Pré-Condições | O sistema deve exibir o formulário para preenchimento do usuário. |
+| Pós-Condições | O sistema deve armazenar as informações desse formulário. |
 | Ponto de Inclusão | Não Há |
 | Ponto de Extensão | Não há |
 
