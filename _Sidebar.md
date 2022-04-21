@@ -18,13 +18,13 @@
 
 * [Especificação | UC001 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001-Cadastro-Pessoa)
 * [Especificação | UC002 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002-Autenticador)
-* [Especificação | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
-* [Especificação | UC004 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002)
-* [Especificação | UC005 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
-* [Especificação | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003)
-* [Especificação | UC007 Gerenciador de Pagamentos](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005)
-* [Especificação | UC008 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004)
-* [Especificação | UC009 Ressarcimento]()
+* [Especificação | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Agendamento)
+* [Especificação | UC004 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004-Funcionamento)
+* [Especificação | UC005 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005-Autoriza)
+* [Especificação | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Pagamento)
+* [Especificação | UC007 Gerenciador de Pagamentos](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007-Gerencia-Pagamento)
+* [Especificação | UC008 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008-Avalia%C3%A7%C3%A3o)
+* [Especificação | UC009 Ressarcimento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009-Ressarcimento)
 
 
 **Diagramas de Sequência**
