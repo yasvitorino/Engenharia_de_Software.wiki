@@ -1,5 +1,5 @@
 ## Diagrama de Casos de Uso
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama_classe/diagrama_classe.png)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama_usecases/diagrama_usecases.png)
 
 <details>
   <summary>Dicionário de Dados:</summary>
