@@ -23,8 +23,8 @@
 
 <details>
   <summary>Lista de Processos que cada ator participa:</summary>
-
-  | Ator:  | Cliente |
+  |  | Cliente |
+  | ------ | ------ |
   | Caso de Uso: | Agendamento |
   | Descrição | Seleciona a opção de agendamento caso queira solicitar algum serviço prestado pela Job Express |
 
