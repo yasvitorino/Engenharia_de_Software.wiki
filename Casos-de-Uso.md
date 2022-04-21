@@ -23,7 +23,11 @@
 
 <details>
   <summary>Lista de Processos que cada ator participa:</summary>
-  
-  ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTASERVICOS.PNG)
+
+  | Ator:  | Cliente |
+  | Caso de Uso: | Agendamento |
+  | Descrição | Seleciona a opção de agendamento caso queira solicitar algum serviço prestado pela Job Express |
+
+  --------------------------
 </details>
 
