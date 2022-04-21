@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC007 |
+| Identificador | UC005 |
 | Atores | Principal: Cliente |
 | Sumário | Autorizar prestador de serviço a iniciar e encerrar o serviço|
 | Complexidade | Média |
