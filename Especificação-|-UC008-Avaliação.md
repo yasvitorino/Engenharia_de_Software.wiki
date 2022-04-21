@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC004 |
+| Identificador | UC008 |
 | Atores | Principal: Cliente|
 | Sumário | Realizar a avaliação do serviço realizado|
 | Complexidade | Média |
