@@ -16,7 +16,7 @@
 
 **Especificações**
 
-* [Especificação | UC001 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009-Cadastro-Pessoa)
+* [Especificação | UC001 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001-Cadastro-Pessoa)
 * [Especificação | UC002 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006)
 * [Especificação | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
 * [Especificação | UC004 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002)
