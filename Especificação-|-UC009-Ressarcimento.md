@@ -1,4 +1,4 @@
-**Feito por [Yasmin Vitorino](https://github.com/yasvitorino)**
+**Feito por [Marcella Costa](https://github.com/MarceCM)**
 
 |  | Caso de Uso |
 | ------ | ------ |
