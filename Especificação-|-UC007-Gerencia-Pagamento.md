@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC005 |
+| Identificador | UC006 |
 | Atores | Principal: Gateaway de Pagamento |
 | Sumário | Gerenciamento de pagamentos|
 | Complexidade | Média |
