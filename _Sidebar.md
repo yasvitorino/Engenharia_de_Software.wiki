@@ -16,27 +16,29 @@
 
 **Especificações**
 
-* [Especificação | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
-* [Especificação | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002)
-* [Especificação | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003)
-* [Especificação | UC004 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004)
-* [Especificação | UC005 Gerenciador de Pagamentos](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005)
-* [Especificação | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006)
-* [Especificação | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
-* [Especificação | UC008 Ressarcimento]()
-* [Especificação | UC009 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009-Cadastro-Pessoa)
+* [Especificação | UC001 Cadastro Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009-Cadastro-Pessoa)
+* [Especificação | UC002 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006)
+* [Especificação | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001)
+* [Especificação | UC004 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002)
+* [Especificação | UC005 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007)
+* [Especificação | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003)
+* [Especificação | UC007 Gerenciador de Pagamentos](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005)
+* [Especificação | UC008 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004)
+* [Especificação | UC009 Ressarcimento]()
+
 
 **Diagramas de Sequência**
 
-* [Diagrama de Sequência | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001-Agendamento-do-Servi%C3%A7o)
-* [Diagrama de Sequência | UC002 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002-Funcionamento-do-Servi%C3%A7o)
-* [Diagrama de Sequência | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003-Pagamento)
-* [Diagrama de Sequência | UC004 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004-Avalia%C3%A7%C3%A3o)
-* [Diagrama de Sequência | UC005 Gerenciador de Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC005---Gerenciador-de-Pagamento)
-* [Diagrama de Sequência | UC006 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006-Autenticador-de-Usu%C3%A1rio)
-* [Diagrama de Sequência | UC007 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007-Autoriza-Prestador)
-* [Diagrama de Sequência | UC008 Ressarcimento]()
-* [Diagrama de Sequência | UC009 Cadastro Pessoa]()
+* [Diagrama de Sequência | UC001 Cadastro Pessoa]()
+* [Diagrama de Sequência | UC002 Autenticador de Usuário](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006-Autenticador-de-Usu%C3%A1rio)
+* [Diagrama de Sequência | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001-Agendamento-do-Servi%C3%A7o)
+* [Diagrama de Sequência | UC004 Funcionamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002-Funcionamento-do-Servi%C3%A7o)
+* [Diagrama de Sequência | UC005 Autoriza Prestador](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007-Autoriza-Prestador)
+* [Diagrama de Sequência | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003-Pagamento)
+* [Diagrama de Sequência | UC007 Gerenciador de Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC005---Gerenciador-de-Pagamento)
+* [Diagrama de Sequência | UC008 Avaliação](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004-Avalia%C3%A7%C3%A3o)
+* [Diagrama de Sequência | UC009 Ressarcimento]()
+
 
 **Diagrama de Estados**
 * [Diagrama de Estados | Pessoa](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Estados-%7C-Pessoa)
@@ -51,8 +53,8 @@
 **Diagramas de Atividades**
 
 * [Diagramas de Atividades | Sistema](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas)
-* [Diagramas de Atividades | UC001 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Atividades-%7C-UC001-Agendamento-do-Servi%C3%A7o)
-* [Diagramas de Atividades | UC003 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas-de-Atividades-%7C-UC003-Pagamento)
+* [Diagramas de Atividades | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Atividades-%7C-UC001-Agendamento-do-Servi%C3%A7o)
+* [Diagramas de Atividades | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas-de-Atividades-%7C-UC003-Pagamento)
 
 
 
