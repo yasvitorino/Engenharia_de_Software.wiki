@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC001 |
+| Identificador | UC003 |
 | Atores | Principal: Cliente|
 | Sumário | Realizar agendamento de um serviço |
 | Complexidade | Baixa |
