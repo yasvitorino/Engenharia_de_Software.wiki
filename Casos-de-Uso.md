@@ -1,3 +1,6 @@
+# Diagrama de Casos de Uso:  
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/DIAGRAMA%20DE%20CLASSE.dr2awio.png)
+
 <details>
   <summary>Dicionário de Dados:</summary>
   
@@ -10,8 +13,3 @@
   ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTASERVICOS.PNG)
 </details>
 
-<details>
-  <summary>Diagrama de Casos de Uso:</summary>
-  
-  ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/DIAGRAMA%20DE%20CLASSE.dr2awio.png)
-</details>
