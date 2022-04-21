@@ -1,20 +1,17 @@
-* **Dicionário de Dados**
 <details>
-  <summary>Clique para exibir:</summary>
+  <summary>Dicionário de Dados:</summary>
   
   ![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/dicionario%20de%20dados.png?raw=true)
 </details>
 
-* **Lista de Processos que cada ator participa**
 <details>
-  <summary>Clique para exibir:</summary>
+  <summary>Lista de Processos que cada ator participa:</summary>
   
   ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/LISTASERVICOS.PNG)
 </details>
 
-* **Diagrama de Casos de Uso**
 <details>
-  <summary>Clique para exibir:</summary>
+  <summary>Diagrama de Casos de Uso:</summary>
   
   ![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/DIAGRAMA%20DE%20CLASSE.dr2awio.png)
 </details>
