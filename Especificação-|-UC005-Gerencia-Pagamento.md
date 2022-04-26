@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC007 |
+| Identificador | UC005 |
 | Atores | Principal: Gateway de Pagamento |
 | Sumário | Gerenciamento de pagamentos|
 | Complexidade | Média |
