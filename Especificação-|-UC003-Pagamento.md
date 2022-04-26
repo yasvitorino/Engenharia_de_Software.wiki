@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC006 |
+| Identificador | UC003 |
 | Atores | Principal: Cliente |
 | Sumário | Realizar o pagamento do serviço |
 | Complexidade | Média |
