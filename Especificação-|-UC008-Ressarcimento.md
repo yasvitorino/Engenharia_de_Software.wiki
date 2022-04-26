@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC009 |
+| Identificador | UC008 |
 | Atores | |
 | Sumário |  |
 | Complexidade | |
