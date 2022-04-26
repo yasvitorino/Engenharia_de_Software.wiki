@@ -1,3 +1,3 @@
 * **Sistema**
 
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/Funcionamento%20do%20Serviço.png)
+![](https://github.com/yasvitorino/Engenharia_de_Software/blob/main/wiki_images/diagrama_atividades/Diagrama%20de%20atividades%20-%20Sistema.drawio.png)
