@@ -1,5 +1,5 @@
 ## Diagrama de Casos de Uso
-![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/main/wiki_images/diagrama_usecases/diagrama_usecases.png)
+![](https://raw.githubusercontent.com/yasvitorino/Engenharia_de_Software/006dd841f205907c6dd1ba7e050a47434bb32d96/wiki_images/diagrama_usecases/caso%20de%20uso.png)
 
 <details>
   <summary>Dicionário de Dados:</summary>
