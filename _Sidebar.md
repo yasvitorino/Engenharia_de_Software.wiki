@@ -52,7 +52,7 @@
 
 **Diagramas de Atividades**
 
-* [Diagramas de Atividades | Sistema](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Atividades-%7C-UC004-Funcionamento-do-Servi%C3%A7o)
+* [Diagramas de Atividades | Sistema](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Atividades-%7C-Sistema)
 * [Diagramas de Atividades | UC003 Agendamento do Serviço](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagrama-de-Atividades-%7C-UC001-Agendamento-do-Servi%C3%A7o)
 * [Diagramas de Atividades | UC006 Pagamento](https://github.com/yasvitorino/Engenharia_de_Software/wiki/Diagramas-de-Atividades-%7C-UC003-Pagamento)
 
