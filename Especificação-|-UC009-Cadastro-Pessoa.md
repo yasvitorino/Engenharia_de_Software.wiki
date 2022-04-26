@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC001 |
+| Identificador | UC009 |
 | Atores | Principal: Cliente e Prestador de Serviço|
 | Sumário | Realizar Cadastro na Plataforma |
 | Complexidade | Baixa |
