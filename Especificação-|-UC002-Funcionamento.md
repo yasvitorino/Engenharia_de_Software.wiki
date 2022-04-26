@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC004 | 
+| Identificador | UC002 | 
 | Atores | Principal: Prestador |
 | Sumário | Prestador realizar serviço solicitado pelo cliente. |
 | Complexidade | Média |
