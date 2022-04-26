@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC002 |
+| Identificador | UC006 |
 | Atores | Principal: Cliente|
 | Sumário | Autenticar o usuário dentro do sistema|
 | Complexidade | Média |
